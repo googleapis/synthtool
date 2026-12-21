@@ -59,14 +59,6 @@ Code samples and snippets live in the `samples/`_ folder.
 
 .. _samples/: https://github.com/{{ metadata['repo']['repo'] }}/tree/main/samples
 
-
-Supported Python Versions
-^^^^^^^^^^^^^^^^^^^^^^^^^
-See this package's metadata (``setup.py`` / ``pyproject.toml``) or `PyPI <https://pypi.org/project/{{ metadata['repo']['distribution_name'] }}/>`_ for supported Python versions.
-If you are using an `end-of-life`_ version of Python, we recommend updating to an actively supported version.
-
-.. _end-of-life: https://devguide.python.org/devcycle/#end-of-life-branches
-
 Mac/Linux
 ^^^^^^^^^
 
